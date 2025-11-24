@@ -3,19 +3,18 @@
 #include<time.h>
 using namespace std;
 
-void sort_choice(vector<int> &sp,int n) {
-
+// Сортировка выбором
+void sort_choice(vector<int> &sp, int n) {
     for (int i = 0; i < n - 1; i++) {
-        int min_index = i;
+        int min_index = i; // Индекс минимального элемента в неотсортированной части
 
         for (int j = i + 1; j < n; j++) {
             if (sp[j] < sp[min_index]) {
-                min_index = j;
+                min_index = j; // Обновляем индекс минимума
             }
         }
 
-
-        swap(sp[i], sp[min_index]);
+        swap(sp[i], sp[min_index]); // Меняем текущий элемент и минимальный
     }
 }
 
