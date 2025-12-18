@@ -18,6 +18,7 @@ void sort_choice(vector<int> &sp, int n) {
 }
 
 
+
 int main() {
     vector<int> sp = {4,10,3,5,1};
 

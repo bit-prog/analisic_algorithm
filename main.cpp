@@ -60,6 +60,7 @@ int main() {
         std::cout << "Ошибка: не удалось открыть файл!" << std::endl;
         return 1;
     }
+
     for (int i:sp) {
         chrono::nanoseconds t1(0);
         chrono::nanoseconds t2(0);

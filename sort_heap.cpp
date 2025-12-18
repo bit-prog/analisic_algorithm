@@ -20,6 +20,7 @@ void sift_through(vector<int> &v, int i, int n) {
     }
 }
 
+
 // Пирамидальная сортировка
 void heap_sort(vector<int> &A, int n) {
     // Построение max-кучи
