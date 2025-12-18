@@ -1,6 +1,7 @@
 #include <iostream>
 using namespace std;
 
+
 // Функция просеивания для пирамидальной сортировки
 void sift_through(vector<int> &v, int i, int n) {
     int largest = i;           // Индекс текущего узла

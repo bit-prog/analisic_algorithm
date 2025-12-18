@@ -13,8 +13,7 @@ void sort_choice(vector<int> &sp, int n) {
                 min_index = j; // Обновляем индекс минимума
             }
         }
-
-        swap(sp[i], sp[min_index]); // Меняем текущий элемент и минимальный
+        if (i!=min_index) swap(sp[i], sp[min_index]); // Меняем текущий элемент и минимальный
     }
 }
 
